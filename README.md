@@ -29,5 +29,6 @@
 🤝 Let's Connect
 
 - 💼 GitHub: "@abhishekyadv-ins" (https://github.com/abhishekyadv-ins)
+- 🔗 LinkedIn: "Abhishek Kumar Yadav" (https://www.linkedin.com/in/abhishekydv-ins/)
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
